@@ -1,0 +1,10 @@
+{
+  "numero": 10,
+  "debut": "2026-11-23",
+  "note": "Valeurs saisies à la main pour le Fortnightly #10 (23 nov. - 6 déc. 2026). Une valeur ici remplace celle calculée depuis la source de sites_poe.csv.",
+  "sites": {
+    "Kasusu": {"valeur": 12206, "source": "Estimation : rapport de terrain WVI, 7 314 screenés du 15 au 22 nov. (8 jours), x tendance des petits sites PNHF du Lubero entre le 15-22 et le 23-30 nov. (0,954), x 14 jours"},
+    "Kalevia": {"valeur": 9929, "source": "Estimation : rapport de terrain WVI, 5 193 screenés du 16 au 22 nov. (7 jours), x tendance Lubero (0,956), x 14 jours"},
+    "Kisima": {"valeur": 1539, "source": "Estimation : rapport de terrain WVI, 638 screenés + 337 passés non screenés les 17-19 nov. comptés au taux des autres jours (84 %), 8 jours, x tendance Lubero (0,954), x 14 jours"}
+  }
+}

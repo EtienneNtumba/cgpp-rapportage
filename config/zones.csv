@@ -1,0 +1,14 @@
+zone;code_ona;province;ip_ona;sous_partenaire;piliers;reco_actifs;reco_cumul;reco_contacts;cas_confirmes
+Beni;benizs;Nord-Kivu;imc;IMC;Surveillance|RCCE|Essential Health Services|Coordination|Logistics;60;60;60;oui
+Katwa;katwazs;Nord-Kivu;imc;IMC;Surveillance|RCCE|Essential Health Services|Coordination|Logistics;80;80;80;oui
+Musienene;musienenezs;Nord-Kivu;adra;ADRA;Surveillance|RCCE|Essential Health Services|Coordination|Logistics;30;30;30;oui
+Goma;gomazs;Nord-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;180;210;180;oui
+Karisimbi;karisimbizs;Nord-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;216;252;216;non
+Rwanguba;rwangubazs;Nord-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;217;241;217;non
+Kalunguta;kalungutazs;Nord-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;200;200;200;oui
+Mutwanga;mutwangazs;Nord-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;220;220;220;oui
+Uvira;uvirazs;Sud-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;221;221;221;non
+Nundu;nunduzs;Sud-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;215;215;215;non
+Nyangezi;nyangezizs;Sud-Kivu;wvi;WVI;Surveillance|RCCE|Essential Health Services|Coordination|Logistics|POE/POC;270;270;270;non
+Lita;litazs;Ituri;adra;ADRA;Surveillance|RCCE|Essential Health Services|Coordination|POE/POC;47;47;47;oui
+Bunia;buniazs;Ituri;adra;ADRA;Surveillance|RCCE;25;25;25;oui

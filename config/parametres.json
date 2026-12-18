@@ -1,0 +1,26 @@
+{
+  "partenaire_fortnightly": "CGPP (World Vision)",
+  "partenaires_ona": ["wvi", "imc", "adra"],
+  "debut_donnees_ona": "2026-09-14",
+  "data_call_reference": {"numero": 9, "debut": "2026-11-09"},
+  "pnhf_debut_historique": "2026-06-01",
+  "canaux_wu": {
+    "Door-to-door / household visits": ["groupvad"],
+    "PoE sites (points of entry)": ["groupesitepoe"],
+    "Schools": ["groupeecole"],
+    "Churches / places of worship": ["groupeglise"],
+    "Other venues": ["groupeautre", "groupesitedepl", "groupecampref", "groupeferme", "groupeparkveh", "groupemine", "grouperadio"],
+    "Markets": ["groupemarche"],
+    "CPS (preschool consultation)": ["groupcps"],
+    "Water points": ["groupepointeau"],
+    "Roundabouts": ["grouperondpoint"],
+    "CPN (prenatal consultation)": ["groupcpn"],
+    "Prayer / mourning rooms": ["groupechambre"],
+    "Motorcycle parks": ["groupeparkmoto"],
+    "Restaurants / hotels": ["grouperesto"],
+    "Butcher shops": ["groupebouch"],
+    "Distribution points": ["groupedistrib"],
+    "Traditional healers": ["groupetradi"]
+  },
+  "seuils_anomalies": {"alertes_par_rapport": 100, "contacts_signes_par_rapport": 50}
+}

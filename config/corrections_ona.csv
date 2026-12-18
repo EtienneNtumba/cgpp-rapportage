@@ -1,0 +1,6 @@
+uuid;champ;valeur_saisie;valeur_corrigee;zone;aire;date;motif
+24bd2c5b-6119-4c60-8982-4877c51ba76e;groupvad/nbrealertemaladeporte;511;0;Beni;kasanga_beni;2026-11-26;511 malades détectés en visite à domicile, aucun notifié : erreur de saisie, à corriger dans ONA
+14c24ffa-237c-4e76-8f54-7ce8c5944cf7;groupvad/nbrealertemaladeporte;530;0;Beni;kasanga_beni;2026-12-04;530 malades détectés en visite à domicile, aucun notifié : erreur de saisie, à corriger dans ONA
+cce11699-bf6c-45ef-b059-3689cee12a3f;groupvad/nbrealertemortporte;15;0;Kalunguta;butuhe;2026-11-25;15 décès détectés, aucun notifié : erreur de saisie probable, à vérifier avec WVI
+29ecfea0-1f85-4d53-8b34-6df20ac6ba55;groupecontact/totalsigne;69;0;Beni;benengule;2026-12-04;69 contacts avec signes : erreur de saisie probable, à vérifier avec IMC
+7fc87ac5-ea12-4d4b-b164-7aadd77ba98e;groupecontact/totalsigne;103;0;Mutwanga;mutwanga;2026-12-12;103 contacts avec signes pour 10 alertes le même jour : erreur probable, à vérifier avec WVI
